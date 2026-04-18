@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q4 Drill 1</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="container d-flex justify-content-center align-items-center min-vh-100">
+        <div class="card p-4 shadow">
+            <h1 class="mb-4 form-h1" "display-6" style="color: rgb(251, 174, 224);">Heat Index Checker</h1>
+
+            <details class="mb-4">
+                <summary class="text-dark">Note:</summary>
+                <p class="instruction-text">
+                    Input the temperature (°C) and humidity (%), then click Check to see the heat index and its status.
+                </p>
+            </details>
+
+            <div class="row">
+                <div class="col-sm-8">
+                    <div class="mb-4">
+                        <label class="form-label text-dark">Degree in °C</label>
+                        <input type="number" id="tempInput" class="form-control" placeholder="Input degree value">
+                    </div>
+
+                    <div class="mb-4">
+                        <label class="form-label text-dark">Humidity in %</label>
+                        <input type="number" id="humidInput" class="form-control" placeholder="Input percentage value">
+                    </div>
+
+                    <button class="btn fw-bold" style="background-color: rgb(251, 174, 224); border-color: rgb(251, 174, 224);" onclick="calculateHeatIndex()">Check</button>                </div>
+                
+                <div class="col-sm-4 d-flex align-items-center justify-content-center">
+                    <div class="emoji-logo">
+                        🔥
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-4 border-top pt-2">
+            <div class="mb-4 pt-2">
+                <p class="small text-muted">Source: <a href="https://www.weather.gov/" target="_blank" class="text-decoration-none text-info">NOAA / National Weather Service</a></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>

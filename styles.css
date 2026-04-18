@@ -1,0 +1,36 @@
+body {
+    background: rgb(250, 218, 235);
+    background-attachment: fixed;
+}
+
+main-card {
+    box-shadow: rgb(251, 174, 224);
+}
+
+.instruction-text {
+    font-size: 0.85rem;
+    font-style: italic;
+    color: rgb(251, 174, 224);
+}
+
+h1 {
+    font-weight: bold;
+}
+
+label {
+    font-weight: bold;
+}
+
+input::placeholder {
+    font-style: italic;
+    font-size: 0.9rem;
+}
+
+.emoji-logo {
+    font-size: 80px;
+    text-shadow: 0 0 20px rgba(251, 174, 224, 0.5); 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    user-select: none;
+}
